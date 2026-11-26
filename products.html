@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — Smart Home Solutions</title>
+  <meta name="description" content="The Smart Home Solutions collection: door lock, security camera, light switch, curtain controller, thermostat and smart speaker.">
+  <meta name="theme-color" content="#01091C">
+  <link rel="icon" type="image/png" href="assets/images/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Applies the saved language before the page paints -->
+  <script>document.documentElement.className="js";try{if(localStorage.getItem("shs-lang")==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl";}}catch(e){}</script>
+</head>
+<body data-page="products">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ===================== HEADER (same on every page) ===================== -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Smart Home Solutions, home page" data-i18n-attr="aria-label:a11y.logo">
+        <img src="assets/images/logo-mark.png" alt="" width="34" height="46">
+        <span class="brand-text"><strong>SMART HOME SOLUTIONS</strong><span data-i18n="brand.tagline">The Art of Intelligent Living</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-i18n-attr="aria-label:a11y.mainNav">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="products.html" aria-current="page" data-i18n="nav.products">Products</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary nav-cta" href="contact.html#book" data-i18n="btn.consult">Book a Consultation</a>
+      </nav>
+      <a class="btn btn--primary btn--sm header-cta" href="contact.html#book" data-i18n="btn.consult">Book a Consultation</a>
+      <button class="cart-btn" type="button" data-cart-open aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span class="cart-count" data-cart-count hidden>0</span></button>
+      <button class="lang-btn" type="button" data-lang-toggle lang="ar" aria-label="View the website in Arabic">عربي</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-i18n-attr="aria-label:a11y.openMenu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-banner" aria-labelledby="page-title">
+      <div class="page-banner-media" aria-hidden="true"><img src="assets/images/hero-villa.jpg" alt=""></div>
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="prod.eyebrow">The collection</p>
+        <h1 id="page-title" class="reveal d1" data-i18n="prod.title">Designed to work <strong>as one</strong></h1>
+        <p class="lead reveal d2" data-i18n="prod.lead">Six devices in black glass with soft gold detail, all controlled from one app.</p>
+      </div>
+    </section>
+
+    <section class="section section--deep section--tight" aria-label="Designed to work as one">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter by category" data-i18n-attr="aria-label:filter.label">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All products</button><button class="filter" type="button" data-filter="security" aria-pressed="false" data-i18n="cat.security">Security</button><button class="filter" type="button" data-filter="lighting" aria-pressed="false" data-i18n="cat.lighting">Lighting</button><button class="filter" type="button" data-filter="comfort" aria-pressed="false" data-i18n="cat.comfort">Comfort & Automation</button><button class="filter" type="button" data-filter="voice" aria-pressed="false" data-i18n="cat.voice">Voice Control</button>
+          <p class="filters-status" data-filter-status aria-live="polite"></p>
+        </div>
+        <div class="p-grid" data-grid>
+        <article class="p-card reveal" data-category="security">
+          <button class="p-media" type="button" data-product="door-lock" aria-label="Smart Door Lock" data-i18n-attr="aria-label:p.door-lock.name">
+            <img src="assets/images/products/door-lock-640.jpg" srcset="assets/images/products/door-lock-640.jpg 640w, assets/images/products/door-lock.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 380px" width="640" height="640" loading="lazy" alt="Black and gold Smart Door Lock with fingerprint reader and keypad, shown with its Smart Home Solutions packaging" data-i18n-attr="alt:p.door-lock.alt">
+          </button>
+          <div class="p-body">
+            <p class="p-cat" data-i18n="cat.security">Security</p>
+            <h3 data-i18n="p.door-lock.name">Smart Door Lock</h3>
+            <p class="p-desc" data-i18n="p.door-lock.desc">Keyless entry by fingerprint, PIN code or app.</p>
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-price="95">OMR 95.000</span></p>
+            <div class="p-actions">
+              <button class="link-btn" type="button" data-product="door-lock"><span data-i18n="btn.exploreOne">Explore Product</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn--primary btn--sm btn--add" type="button" data-add="door-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="p-card reveal d1" data-category="security">
+          <button class="p-media" type="button" data-product="security-camera" aria-label="Smart Security Camera" data-i18n-attr="aria-label:p.security-camera.name">
+            <img src="assets/images/products/security-camera-640.jpg" srcset="assets/images/products/security-camera-640.jpg 640w, assets/images/products/security-camera.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 380px" width="640" height="640" loading="lazy" alt="Black and gold Smart Security Camera with a softly lit lens, shown with its Smart Home Solutions packaging" data-i18n-attr="alt:p.security-camera.alt">
+          </button>
+          <div class="p-body">
+            <p class="p-cat" data-i18n="cat.security">Security</p>
+            <h3 data-i18n="p.security-camera.name">Smart Security Camera</h3>
+            <p class="p-desc" data-i18n="p.security-camera.desc">2K video, night vision and motion alerts in the app.</p>
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-price="59">OMR 59.000</span></p>
+            <div class="p-actions">
+              <button class="link-btn" type="button" data-product="security-camera"><span data-i18n="btn.exploreOne">Explore Product</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn--primary btn--sm btn--add" type="button" data-add="security-camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="p-card reveal d2" data-category="lighting">
+          <button class="p-media" type="button" data-product="light-switch" aria-label="Smart Light Switch" data-i18n-attr="aria-label:p.light-switch.name">
+            <img src="assets/images/products/light-switch-640.jpg" srcset="assets/images/products/light-switch-640.jpg 640w, assets/images/products/light-switch.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 380px" width="640" height="640" loading="lazy" alt="Black glass Smart Light Switch with gold frame and softly lit controls, shown with its packaging" data-i18n-attr="alt:p.light-switch.alt">
+          </button>
+          <div class="p-body">
+            <p class="p-cat" data-i18n="cat.lighting">Lighting</p>
+            <h3 data-i18n="p.light-switch.name">Smart Light Switch</h3>
+            <p class="p-desc" data-i18n="p.light-switch.desc">A glass touch panel to switch and dim every room.</p>
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-price="29">OMR 29.000</span></p>
+            <div class="p-actions">
+              <button class="link-btn" type="button" data-product="light-switch"><span data-i18n="btn.exploreOne">Explore Product</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn--primary btn--sm btn--add" type="button" data-add="light-switch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="p-card reveal d3" data-category="comfort">
+          <button class="p-media" type="button" data-product="curtain-controller" aria-label="Smart Curtain Controller" data-i18n-attr="aria-label:p.curtain-controller.name">
+            <img src="assets/images/products/curtain-controller-640.jpg" srcset="assets/images/products/curtain-controller-640.jpg 640w, assets/images/products/curtain-controller.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 380px" width="640" height="640" loading="lazy" alt="Black and gold Smart Curtain Controller wall panel with open, pause and close buttons, shown with its packaging" data-i18n-attr="alt:p.curtain-controller.alt">
+          </button>
+          <div class="p-body">
+            <p class="p-cat" data-i18n="cat.comfort">Comfort & Automation</p>
+            <h3 data-i18n="p.curtain-controller.name">Smart Curtain Controller</h3>
+            <p class="p-desc" data-i18n="p.curtain-controller.desc">Open, pause or close your curtains, quietly.</p>
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-price="75">OMR 75.000</span></p>
+            <div class="p-actions">
+              <button class="link-btn" type="button" data-product="curtain-controller"><span data-i18n="btn.exploreOne">Explore Product</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn--primary btn--sm btn--add" type="button" data-add="curtain-controller"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="p-card reveal" data-category="comfort">
+          <button class="p-media" type="button" data-product="thermostat" aria-label="Smart Thermostat" data-i18n-attr="aria-label:p.thermostat.name">
+            <img src="assets/images/products/thermostat-640.jpg" srcset="assets/images/products/thermostat-640.jpg 640w, assets/images/products/thermostat.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 380px" width="640" height="640" loading="lazy" alt="Black and gold Smart Thermostat with a round display showing 22°C, shown with its packaging" data-i18n-attr="alt:p.thermostat.alt">
+          </button>
+          <div class="p-body">
+            <p class="p-cat" data-i18n="cat.comfort">Comfort & Automation</p>
+            <h3 data-i18n="p.thermostat.name">Smart Thermostat</h3>
+            <p class="p-desc" data-i18n="p.thermostat.desc">Precise cooling and heating, from the wall or the app.</p>
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-price="69">OMR 69.000</span></p>
+            <div class="p-actions">
+              <button class="link-btn" type="button" data-product="thermostat"><span data-i18n="btn.exploreOne">Explore Product</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn--primary btn--sm btn--add" type="button" data-add="thermostat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="p-card reveal d1" data-category="voice">
+          <button class="p-media" type="button" data-product="smart-speaker" aria-label="Smart Speaker" data-i18n-attr="aria-label:p.smart-speaker.name">
+            <img src="assets/images/products/smart-speaker-640.jpg" srcset="assets/images/products/smart-speaker-640.jpg 640w, assets/images/products/smart-speaker.jpg 1200w" sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 380px" width="640" height="640" loading="lazy" alt="Black and gold Smart Speaker with a softly lit top ring, shown with its packaging" data-i18n-attr="alt:p.smart-speaker.alt">
+          </button>
+          <div class="p-body">
+            <p class="p-cat" data-i18n="cat.voice">Voice Control</p>
+            <h3 data-i18n="p.smart-speaker.name">Smart Speaker</h3>
+            <p class="p-desc" data-i18n="p.smart-speaker.desc">Premium sound and hands-free control of your home.</p>
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-price="49">OMR 49.000</span></p>
+            <div class="p-actions">
+              <button class="link-btn" type="button" data-product="smart-speaker"><span data-i18n="btn.exploreOne">Explore Product</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button class="btn btn--primary btn--sm btn--add" type="button" data-add="smart-speaker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            </div>
+          </div>
+        </article>
+        </div>
+        <p class="price-note" data-i18n="price.note">Guide prices for each device, including VAT. Installation is quoted after a home visit.</p>
+      </div>
+    </section>
+
+    <section class="section section--dark split-band" aria-labelledby="app-title">
+      <div class="container split">
+        <div class="split-media reveal"><img src="assets/images/experience/room-lit-open.jpg" alt="" loading="lazy" width="1012" height="1524"></div>
+        <div>
+          <p class="eyebrow reveal" data-i18n="prod.app.eyebrow">One app</p>
+          <h2 id="app-title" class="reveal d1" data-i18n="prod.app.title">Every device, <strong>one touch away</strong></h2>
+          <p class="lead reveal d2" data-i18n="prod.app.text">See how the devices work together in our interactive demonstration: set a routine, dim the lights and close the curtains.</p>
+          <div class="btn-row reveal d3">
+            <a class="btn btn--primary" href="index.html#experience" data-i18n="btn.tryDemo">Try the interactive demo</a>
+            <a class="btn btn--ghost" href="contact.html#book" data-i18n="btn.consult">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PRODUCT WINDOW (filled from js/data.js) ===================== -->
+  <dialog class="pd" id="product-dialog" aria-labelledby="pd-title">
+    <div class="pd-inner">
+      <button class="icon-btn pd-close" type="button" data-pd-close aria-label="Close" data-i18n-attr="aria-label:a11y.close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="pd-gallery">
+        <div class="pd-stage">
+          <img data-pd-img alt="">
+          <video data-pd-video muted loop playsinline preload="none" hidden></video>
+          <span class="pd-demo-note" data-pd-demo-note hidden data-i18n="dlg.demoNote">Demonstration footage</span>
+        </div>
+        <div class="pd-views" role="group" aria-label="Image views" data-i18n-attr="aria-label:dlg.views">
+          <button type="button" data-pd-view="product" aria-pressed="true" data-i18n="dlg.product">Product</button>
+          <button type="button" data-pd-view="closeup" aria-pressed="false" data-i18n="dlg.closeup">Close-up</button>
+          <button type="button" data-pd-view="demo" aria-pressed="false" data-i18n="dlg.demo">Demonstration</button>
+        </div>
+      </div>
+      <div class="pd-body">
+        <p class="p-cat" data-pd-cat></p>
+        <h2 id="pd-title" data-pd-name></h2>
+        <p class="pd-tag" data-pd-tag></p>
+        <p class="pd-summary" data-pd-summary></p>
+        <div class="pd-cols">
+          <div><h3 data-i18n="dlg.features">Key features</h3><ul class="pd-list" data-pd-features></ul></div>
+          <div><h3 data-i18n="dlg.uses">Suitable for</h3><ul class="pd-list" data-pd-uses></ul></div>
+        </div>
+        <h3 data-i18n="dlg.app">In the Smart Home Solutions app</h3>
+        <ol class="pd-app" data-pd-app></ol>
+        <div class="pd-foot">
+          <p class="p-price"><span class="p-price-label" data-i18n="price.guide">Guide price</span> <span class="amount" data-pd-price></span> <span class="vat" data-i18n="price.vat">per device, incl. VAT</span></p>
+          <div class="pd-actions">
+            <button class="btn btn--primary" type="button" data-pd-add><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="btn.add">Add to Cart</span></button>
+            <a class="btn btn--ghost" data-pd-quote href="contact.html#book" data-i18n="btn.quote">Request a Quote</a>
+          </div>
+        </div>
+        <a class="link-btn pd-wa" data-wa-product href="https://wa.me/96894394954" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9.2 9.3c.3 2.2 2.4 4.3 4.6 4.6l1-1.1 1.7.8c-.3 1-1.1 1.6-2.1 1.5-2.7-.2-4.9-2.4-5.1-5.1-.1-1 .5-1.8 1.5-2.1l.8 1.7z"/></svg><span data-i18n="btn.wa">Ask on WhatsApp</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== FOOTER (same on every page) ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/logo.png" alt="Smart Home Solutions — The Art of Intelligent Living" data-i18n-attr="alt:a11y.logoFull" width="180" height="144" loading="lazy">
+        <p data-i18n="footer.about">Thoughtfully designed smart-home solutions for modern living in Oman.</p>
+      </div>
+      <div>
+        <h2 class="footer-h" data-i18n="footer.explore">Explore</h2>
+        <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="products.html" data-i18n="nav.products">Products</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h" data-i18n="footer.contact">Contact</h2>
+        <ul class="footer-contact">
+          <li><a href="tel:+96894394954"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span class="ltr">+968 94394954</span></a></li>
+          <li><a href="mailto:contact@smarthomesolutions.om"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><span class="ltr">contact@smarthomesolutions.om</span></a></li>
+          <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span data-i18n="footer.location">Seeb, Muscat, Sultanate of Oman</span></span></li>
+          <li><a href="https://wa.me/96894394954?text=Hello%20Smart%20Home%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20your%20smart%20home%20products." data-wa="general" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9.2 9.3c.3 2.2 2.4 4.3 4.6 4.6l1-1.1 1.7.8c-.3 1-1.1 1.6-2.1 1.5-2.7-.2-4.9-2.4-5.1-5.1-.1-1 .5-1.8 1.5-2.1l.8 1.7z"/></svg><span data-i18n="footer.whatsapp">WhatsApp us</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Smart Home Solutions. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <span class="footer-tag" data-i18n="brand.tagline">The Art of Intelligent Living</span>
+    </div>
+  </footer>
+
+  <!-- ===================== CART DRAWER + ORDER REQUEST (same on every page) =====================
+       The cart is saved in the visitor's browser (localStorage "shs-cart").
+       "Submit Order Request" posts the Netlify form "product-order" below.
+       Nothing is paid online: it is an order request that the team confirms. -->
+  <dialog class="cart" id="cart" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <div class="cart-head">
+        <h2 id="cart-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg><span data-i18n="cart.title">Your cart</span> <span class="cart-head-count" data-cart-items-label></span></h2>
+        <button class="icon-btn" type="button" data-cart-close aria-label="Close cart" data-i18n-attr="aria-label:cart.close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+
+      <div class="cart-view" data-cart-view="cart">
+        <div class="cart-empty" data-cart-empty>
+          <span class="why-ic why-ic--lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 01-1 .8H7.2a1 1 0 01-1-.8z"/><path d="M9 10V7a3 3 0 016 0v3"/></svg></span>
+          <h3 data-i18n="cart.empty">Your cart is empty</h3>
+          <p data-i18n="cart.emptyText">Browse the collection and add the devices you would like for your home.</p>
+          <a class="btn btn--primary" href="products.html" data-i18n="cart.browse">Browse products</a>
+        </div>
+        <ul class="cart-items" data-cart-items></ul>
+        <div class="cart-foot" data-cart-foot>
+          <p class="cart-limit" data-cart-limit role="status" aria-live="polite"></p>
+          <div class="cart-total"><span data-i18n="cart.total">Estimated total</span><strong data-cart-total></strong></div>
+          <p class="cart-note" data-i18n="cart.note">Guide prices per device, including VAT. The final quote is subject to confirmation, and installation is quoted separately.</p>
+          <button class="btn btn--primary btn--block" type="button" data-cart-checkout><span data-i18n="cart.request">Request Order</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="cart-row">
+            <button class="btn btn--ghost" type="button" data-cart-close data-i18n="cart.continue">Continue Shopping</button>
+            <button class="link-btn link-btn--muted" type="button" data-cart-clear><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13"/></svg><span data-cart-clear-label data-i18n="cart.clear">Clear cart</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-view" data-cart-view="checkout" hidden>
+        <button class="link-btn cart-back" type="button" data-cart-back><svg class="arr-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-i18n="cart.back">Back to cart</span></button>
+        <h3 class="cart-sub" data-i18n="cart.summary">Order summary</h3>
+        <ul class="sum-list" data-sum-list></ul>
+        <div class="cart-total"><span data-i18n="cart.total">Estimated total</span><strong data-cart-total></strong></div>
+        <p class="cart-note" data-i18n="cart.note">Guide prices per device, including VAT. The final quote is subject to confirmation, and installation is quoted separately.</p>
+
+        <h3 class="cart-sub" data-i18n="cart.details">Your details</h3>
+        <form id="order-form" class="order-form" name="product-order" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="company">
+          <input type="hidden" name="form-name" value="product-order">
+          <input type="hidden" name="order-summary" value="">
+          <input type="hidden" name="order-items" value="">
+          <input type="hidden" name="item-count" value="">
+          <input type="hidden" name="estimated-total" value="">
+          <input type="hidden" name="language" value="en">
+          <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+          <div class="form-grid">
+            <div class="field field--full">
+              <label for="o-name" data-i18n="form.name">Full name</label>
+              <input id="o-name" name="name" type="text" autocomplete="name" required aria-describedby="o-name-err">
+              <p class="field-err" id="o-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="o-phone" data-i18n="form.phone">Phone number</label>
+              <input id="o-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+968 9XXX XXXX" required aria-describedby="o-phone-err" dir="ltr">
+              <p class="field-err" id="o-phone-err"></p>
+            </div>
+            <div class="field">
+              <label for="o-email" data-i18n="form.email">Email</label>
+              <input id="o-email" name="email" type="email" autocomplete="email" required aria-describedby="o-email-err" dir="ltr">
+              <p class="field-err" id="o-email-err"></p>
+            </div>
+            <div class="field field--full">
+              <label for="o-area" data-i18n="form.area">Area</label>
+              <select id="o-area" name="area" required aria-describedby="o-area-err">
+                <option value="" data-i18n="form.areaChoose">Choose your area</option><option value="seeb" data-i18n="form.a.seeb">Seeb</option><option value="muscat" data-i18n="form.a.muscat">Muscat</option><option value="bawshar" data-i18n="form.a.bawshar">Bawshar</option><option value="mutrah" data-i18n="form.a.mutrah">Mutrah</option><option value="amerat" data-i18n="form.a.amerat">Al Amerat</option><option value="other" data-i18n="form.a.other">Elsewhere in Oman</option>
+              </select>
+              <p class="field-err" id="o-area-err"></p>
+            </div>
+            <div class="field field--full">
+              <label for="o-location" data-i18n="order.location">Delivery / installation location</label>
+              <input id="o-location" name="location" type="text" autocomplete="street-address" required aria-describedby="o-location-err" placeholder="Neighbourhood, street or nearby landmark" data-i18n-attr="placeholder:order.locationPh">
+              <p class="field-err" id="o-location-err"></p>
+            </div>
+            <div class="field field--full">
+              <label for="o-notes"><span data-i18n="order.notes">Additional notes</span> <span class="opt" data-i18n="form.optional">(optional)</span></label>
+              <textarea id="o-notes" name="notes" rows="3" placeholder="For example: preferred time to call, or questions about installation." data-i18n-attr="placeholder:order.notesPh"></textarea>
+            </div>
+          </div>
+          <p class="form-alert" data-form-alert role="alert" hidden></p>
+          <button class="btn btn--primary btn--block" type="submit" data-submit><span data-i18n="order.submit">Submit Order Request</span></button>
+          <p class="or-line"><span data-i18n="order.or">or</span></p>
+          <a class="btn btn--wa btn--block" href="https://wa.me/96894394954" data-wa-order target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9.2 9.3c.3 2.2 2.4 4.3 4.6 4.6l1-1.1 1.7.8c-.3 1-1.1 1.6-2.1 1.5-2.7-.2-4.9-2.4-5.1-5.1-.1-1 .5-1.8 1.5-2.1l.8 1.7z"/></svg><span data-i18n="order.wa">Send Order via WhatsApp</span></a>
+          <p class="form-note" data-i18n="order.waNote">WhatsApp opens with your order written out. We receive it once you press send in WhatsApp.</p>
+          <p class="form-note form-note--pay" data-i18n="order.notPay">This is an order request, not a payment. No payment is taken on this website.</p>
+        </form>
+      </div>
+
+      <div class="cart-view cart-done" data-cart-view="done" hidden tabindex="-1">
+        <span class="why-ic why-ic--lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        <h3 data-i18n="order.doneTitle">Order request received</h3>
+        <p data-order-success></p>
+        <button class="btn btn--primary" type="button" data-cart-close data-i18n="cart.continue">Continue Shopping</button>
+        <a class="link-btn" href="https://wa.me/96894394954" data-wa="general" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9.2 9.3c.3 2.2 2.4 4.3 4.6 4.6l1-1.1 1.7.8c-.3 1-1.1 1.6-2.1 1.5-2.7-.2-4.9-2.4-5.1-5.1-.1-1 .5-1.8 1.5-2.1l.8 1.7z"/></svg><span data-i18n="success.wa">Message us on WhatsApp</span></a>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" data-toast role="status" aria-live="polite" hidden>
+    <span class="toast-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-toast-text></span>
+    <button class="toast-btn" type="button" data-cart-open data-toast-view></button>
+  </div>
+
+  <script src="js/translations.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

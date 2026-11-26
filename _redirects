@@ -1,0 +1,3 @@
+# The old Categories page is now part of Products (use the filters there)
+/categories.html   /products.html   301
+/categories        /products.html   301
